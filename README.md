@@ -16,14 +16,13 @@
 
 - **Внутренний домен:** corp.home.arpa
 - **Гипервизор:** Proxmox VE
-- **Файрвол:** OPNsense
+- **IP Proxmox:** 192.168.100.50
+- **Файрвол:** OPNsense (планируется)
 
 ## Документация
 
-- [IP-план](docs/ip-plan.md)
-- [Матрица доступа](docs/access-matrix.md)
+- [IP-план](docs/ip_plan.docx)
+- [Матрица доступа](docs/Network_access_matrix.docx)
+- [Схема наименований](docs/naming_scheme.docx)
 - [Changelog](docs/CHANGELOG.md)
 
-## Статус
-
-Этап 0: подготовка среды — в процессе.
