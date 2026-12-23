@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net" agent="AquaShine">
+  <diagram id="er" name="Логическая схема БД">
+    <mxGraphModel dx="935" dy="656" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="400" width="580" x="540" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-5" edge="1" parent="1" source="3PQSRnY6-lkyHJfZcVtn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3PQSRnY6-lkyHJfZcVtn-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-6" edge="1" parent="1" source="3PQSRnY6-lkyHJfZcVtn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3PQSRnY6-lkyHJfZcVtn-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-7" edge="1" parent="1" source="3PQSRnY6-lkyHJfZcVtn-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="3PQSRnY6-lkyHJfZcVtn-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="FW01 (OPNsense)&lt;br&gt;&lt;div&gt;192.168.1.1&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="192.168.10.1" vertex="1">
+          <mxGeometry height="60" width="120" x="620" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="192.168.20.1" vertex="1">
+          <mxGeometry height="60" width="120" x="780" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="192.168.100.1" vertex="1">
+          <mxGeometry height="60" width="120" x="940" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Серверная подсеть" vertex="1">
+          <mxGeometry height="30" width="120" x="620" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Linux-подсеть" vertex="1">
+          <mxGeometry height="30" width="120" x="780" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="3PQSRnY6-lkyHJfZcVtn-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Клиенты" vertex="1">
+          <mxGeometry height="30" width="60" x="970" y="690" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
