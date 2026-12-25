@@ -17,7 +17,8 @@
 - **Внутренний домен:** corp.home.arpa
 - **Гипервизор:** Proxmox VE
 - **IP Proxmox:** 192.168.100.50
-- **Файрвол:** OPNsense (планируется)
+- **Файрвол:** OPNsense (FW01, LAN: 192.168.1.1)
+- **VLAN:** 10 (SERVERS), 20 (LINUX), 30 (CLIENTS), 40 (MGMT)
 
 ## Документация
 
